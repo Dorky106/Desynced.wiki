@@ -1,0 +1,14 @@
+Description: A slightly improved basic mining robot with 2 mining components, with Blight Crystal as it's default
+
+Base: Twinbot
+
+Components:
+
+* Miner
+* Miner
+
+
+ID String
+----
+DSB5V4ADMl60ojrMo0gBQMf0KrwDF2bZvoO1O3yhj0snmpx4ERclN4FI4rX0NN83J2Y8xJD2VlK3D2pGnX52qfFxO3bOXGs3Egc4G0fg4Fm0kGNlJ0Bo5cD06q3vf2EGAY239lv8P1ViSPU0hXeR11orDMY2oN64b244UTv16qsWR0lPN2p1dHHZh2MuXab1QvobC2VrYr01r2LCc3ksztR2zMC0L0Sh8Th8ffZ
+----
