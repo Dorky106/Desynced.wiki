@@ -3,5 +3,5 @@ Description: Checks if item being requested is greater than 0, and that item typ
 How to use: Put into it's parameter what item and how much of it you want to request.
 
 ----
-DSC5j3hcpVA0tML790sMbSC2TM91F0r0LS40MgNBw0flDfB473K7h4TCQAL3gFXSC1MSuqi4RsyM04FFDB61caAni3F18Bu3wK2md32xdk816ofWL0AwzZV3CoGV33JJ9og1EzMak3mLryI1p1Rw94Xa3N12xssuL31bekt2Qe2Y32F1zvT2YL1ED2PSG730uDuPD26nP8Q2V91F60w0idl0nqB0P
+DSC5j3ij1dA0tML992qzJVk2YQWAK43Guky0OsYam1L6KWr2bFwHZ0GTySD05G6oW22C00S3aXFtZ4RgCIB0OXE5j2vvy3a1TNNeu1oTOyx3CoRCX0TFc4P2kc4uR1n3F0o09pND11c2kM53oHGSs32fTRH454IgJ23gKB21Nt1C34Sc9Ul0nJ6hn4GbyZq1qDFK83uZ5iE0aD1KG47JjyL1D4JD90th
 ----
