@@ -1,9 +1,9 @@
 # Behaviours
-Base Scripts:
+## Base Scripts
 
-Subroutines:
+## Subroutines
 
 # Blueprints
-## Miners:
+## Miners
 Basic Miner (Metal)
 
