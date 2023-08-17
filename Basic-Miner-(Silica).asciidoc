@@ -1,4 +1,4 @@
-Description: A basic mining robot, with Crystal as it's default
+Description: A basic mining robot, with Silica as it's default
 
 Base: Worker
 
@@ -9,5 +9,5 @@ Components:
 
 ID String
 ----
-
+DSBV3WDhAs1z7LSI00VSKK00e9B320BKzf25sybZ22TIun21O99B275UrF1kJnjk1kNaWA1mYbmj1mdosX2LKjLp00ZkME1vjKJE1mZhKW00RbvO00003O29Kh8q001Nfh1tOdAC1DjbAh1os9KL21MSVE0jYjzh1vhKvT30OEol1rA1Ms06z
 ----
