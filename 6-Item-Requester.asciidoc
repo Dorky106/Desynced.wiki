@@ -1,6 +1,6 @@
 Description: Allows up to 6 items up to requested into unit's/building's inventory.
 
-How to use: Upon loading the behaviour, 6 parameters are added to the behaviour controller.  With the object selected, you can input what six items you want it to hold and how many of each item.  Each request goes through subroutine "Request Item".
+How to use: Upon loading the behaviour, 6 parameters are added to the behaviour controller.  With the object selected, you can input what six items you want it to hold and how many of each item.  Each request goes through subroutine "https://github.com/Dorky106/Desynced/wiki/Request-Item[Request Item]".
 
 ID String
 ----
