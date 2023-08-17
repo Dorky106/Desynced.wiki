@@ -1,0 +1,14 @@
+Description: A slightly improved basic mining robot with 2 mining components, with Metal as it's default
+
+Base: Twinbot
+
+Components:
+
+* Miner
+* Miner
+
+
+ID String
+----
+DSB4q4ADMl60ojrMo0gBQMf0KrwDF2bZvoO1O3yhj0snmpx4ERclN4FI4rX0NN83J2Y8xJD2VlK3D2pGnX52qfFxO3bOXGs3Egc4G0fg4Fm0kGNlJ0Bo5cD06q3vf2EGAY239lv8P1ViSPU0hXeR11orDMY2oN64b3EjnmR0wAqOp3F9TyB3XWrBA2ORlax3M6Dtm2vvvxm0qEI5p0xAvot
+----
