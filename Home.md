@@ -1,5 +1,6 @@
 # Behaviours
 ## Base Scripts
+* [6 Item Requester](https://github.com/Dorky106/Desynced/wiki/6-Item-Requester)
 
 ## Subroutines
 
