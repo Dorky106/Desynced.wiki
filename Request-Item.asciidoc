@@ -1,0 +1,7 @@
+Description: Checks if item being requested is greater than 0, and that item type is not null.
+
+How to use: Put into it's parameter what item and how much of it you want to request.
+
+----
+DSC5j3hcpVA0tML790sMbSC2TM91F0r0LS40MgNBw0flDfB473K7h4TCQAL3gFXSC1MSuqi4RsyM04FFDB61caAni3F18Bu3wK2md32xdk816ofWL0AwzZV3CoGV33JJ9og1EzMak3mLryI1p1Rw94Xa3N12xssuL31bekt2Qe2Y32F1zvT2YL1ED2PSG730uDuPD26nP8Q2V91F60w0idl0nqB0P
+----
